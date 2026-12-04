@@ -1,0 +1,19 @@
+{
+  "name": "Essential Calculator",
+  "short_name": "Essential Calc",
+  "description": "A thoughtful calculator by AXo.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f7f6",
+  "theme_color": "#f4f7f6",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
