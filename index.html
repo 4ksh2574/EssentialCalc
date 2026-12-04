@@ -110,7 +110,7 @@ $("#hapticSetting").onclick=()=>{state.haptic=!state.haptic;persist();render()};
 $("#precision").onchange=e=>{state.precision=+e.target.value;persist();render()};
 $("#category").onchange=initUnits;$("#amount").oninput=convert;$("#fromUnit").onchange=convert;$("#toUnit").onchange=convert;
 $("#swapUnits").onclick=()=>{let f=$("#fromUnit"),t=$("#toUnit"),v=f.value;f.value=t.value;t.value=v;convert()};
-document.addEventListener("keydown",e=>{if(e.ctrlKey||e.metaKey||e.altKey)return;if(/^[0-9.]$/.test(e.key))insert(e.key);else if(["+","-","*","/","(",")","%","^","!"].includes(e.key))insert(e.key);else if(e.key==="Enter"||e.key==="="){e.preventDefault();equals()}else if(e.key==="Backspace"){state.expr=state.expr.slice(0,-1);render()}else if(e.key==="Escape"){state.expr="";render()}});
+document.addEventListener("keydown",e=>{if(e.ctrlKey||e.metaKey||e.altKey)return;if(["INPUT","SELECT","TEXTAREA"].includes(document.activeElement?.tagName))return;if(/^[0-9.]$/.test(e.key))insert(e.key);else if(["+","-","*","/","(",")","%","^","!"].includes(e.key))insert(e.key);else if(e.key==="Enter"||e.key==="="){e.preventDefault();equals()}else if(e.key==="Backspace"){state.expr=state.expr.slice(0,-1);render()}else if(e.key==="Escape"){state.expr="";render()}});
 applyTheme();syncSettings();initUnits();renderHistory();switchView("calculator");
 if("serviceWorker" in navigator)window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));
 </script>
