@@ -1,0 +1,29 @@
+# Flutter / Dart
+.dart_tool/
+.packages
+.pub/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Android / IDE
+.gradle/
+.idea/
+*.iml
+local.properties
+key.properties
+*.jks
+*.keystore
+
+# Local reverse-engineering inputs and generated binaries
+research-inputs/
+*.xapk
+*.apk
+*.aab
+*.so
+*.dylib
+*.dll
+
+# OS/editor
+.DS_Store
+Thumbs.db
