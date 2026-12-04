@@ -1,0 +1,1404 @@
+# PopCalc 1.7.5 — Recovered string inventory
+
+Extracted from the supplied compiled `libapp.so`. These are surviving string literals and Dart library URIs, **not source code**. Some entries may be framework or diagnostic strings rather than app UI copy.
+
+## Application Dart library paths (68)
+
+- `package:popcalc/core/app_icon/app_icons.dart`
+- `package:popcalc/core/audio/app_sounds.dart`
+- `package:popcalc/core/engine/ast.dart`
+- `package:popcalc/core/engine/calc_error.dart`
+- `package:popcalc/core/engine/evaluator.dart`
+- `package:popcalc/core/engine/expression.dart`
+- `package:popcalc/core/engine/formatter.dart`
+- `package:popcalc/core/engine/parser.dart`
+- `package:popcalc/core/engine/token.dart`
+- `package:popcalc/core/haptics/app_haptics.dart`
+- `package:popcalc/core/quick_tile/quick_tile.dart`
+- `package:popcalc/core/review/review_prompter.dart`
+- `package:popcalc/core/storage/entitlement_store.dart`
+- `package:popcalc/core/storage/history_store.dart`
+- `package:popcalc/core/storage/play_purchase_service.dart`
+- `package:popcalc/core/storage/rates_store.dart`
+- `package:popcalc/core/storage/session_store.dart`
+- `package:popcalc/core/storage/settings_store.dart`
+- `package:popcalc/core/theme/app_theme.dart`
+- `package:popcalc/core/theme/material_feel.dart`
+- `package:popcalc/core/theme/numeral_font.dart`
+- `package:popcalc/core/theme/skin_catalog.dart`
+- `package:popcalc/core/theme/theme_tokens.dart`
+- `package:popcalc/core/tips/tips.dart`
+- `package:popcalc/core/units/currency.dart`
+- `package:popcalc/core/units/units.dart`
+- `package:popcalc/core/update/update_prompter.dart`
+- `package:popcalc/core/whats_new/whats_new.dart`
+- `package:popcalc/core/widgets/home_widgets.dart`
+- `package:popcalc/core/window/app_window.dart`
+- `package:popcalc/features/calculator/application/calculator_controller.dart`
+- `package:popcalc/features/calculator/application/calculator_state.dart`
+- `package:popcalc/features/calculator/presentation/calculator_screen.dart`
+- `package:popcalc/features/calculator/presentation/widgets/backspace_icon.dart`
+- `package:popcalc/features/calculator/presentation/widgets/celebration_burst.dart`
+- `package:popcalc/features/calculator/presentation/widgets/coach_tip.dart`
+- `package:popcalc/features/calculator/presentation/widgets/doom_incursion.dart`
+- `package:popcalc/features/calculator/presentation/widgets/doom_mask.dart`
+- `package:popcalc/features/calculator/presentation/widgets/drop_backdrop.dart`
+- `package:popcalc/features/calculator/presentation/widgets/egg_hint.dart`
+- `package:popcalc/features/calculator/presentation/widgets/expression_line.dart`
+- `package:popcalc/features/calculator/presentation/widgets/extruded_number.dart`
+- `package:popcalc/features/calculator/presentation/widgets/grain_overlay.dart`
+- `package:popcalc/features/calculator/presentation/widgets/ink_spill.dart`
+- `package:popcalc/features/calculator/presentation/widgets/key_button.dart`
+- `package:popcalc/features/calculator/presentation/widgets/keypad.dart`
+- `package:popcalc/features/calculator/presentation/widgets/numeral_animator.dart`
+- `package:popcalc/features/calculator/presentation/widgets/sand_worm.dart`
+- `package:popcalc/features/calculator/presentation/widgets/scientific_tray.dart`
+- `package:popcalc/features/calculator/presentation/widgets/top_bar.dart`
+- `package:popcalc/features/calculator/presentation/widgets/whats_new_card.dart`
+- `package:popcalc/features/converter/application/converter_controller.dart`
+- `package:popcalc/features/converter/presentation/converter_screen.dart`
+- `package:popcalc/features/history/presentation/history_sheet.dart`
+- `package:popcalc/features/settings/presentation/hunt_note_sheet.dart`
+- `package:popcalc/features/settings/presentation/settings_sheet.dart`
+- `package:popcalc/features/settings/presentation/widget_gallery_sheet.dart`
+- `package:popcalc/features/splash/presentation/splash_screen.dart`
+- `package:popcalc/features/themes/presentation/dunesday_bundle.dart`
+- `package:popcalc/features/themes/presentation/purchase_feedback.dart`
+- `package:popcalc/features/themes/presentation/store_widgets.dart`
+- `package:popcalc/features/themes/presentation/theme_bundle_sheet.dart`
+- `package:popcalc/features/themes/presentation/theme_card.dart`
+- `package:popcalc/features/themes/presentation/theme_detail_sheet.dart`
+- `package:popcalc/features/themes/presentation/theme_preview_overlay.dart`
+- `package:popcalc/features/themes/presentation/theme_store_screen.dart`
+- `package:popcalc/main.dart`
+- `package:popcalc/pad/pad_main.dart`
+
+## Readable multi-word string candidates (1327)
+
+- 0451907c2eaa8467e848c0067bfe8ed4product no-asan no-msan no-tsan no-shared_data no-code_comments no-dwarf_stack_traces arm android no-compressed-pointers
+- No such method or field: getApplicationContext
+- Unable to find a path to "
+- Invalid arguments for 'resize' method sent to dev.flutter/channel-buffers (channel name must be less than 254 characters long)
+- HELL ANSWERS TO ME
+- Value not in range
+- Unrecognized message
+- Philippine Peso
+- Three switches. Pick your sound.
+- Tanzanian Shilling
+- ' is not a subtype of
+- WHOLE NUMBERS ONLY
+- Quiet, sharp, classic.
+- exceeds the
+- Invalid arguments for 'overflow' method sent to dev.flutter/channel-buffers (second argument must be a boolean)
+- Scaffold.of() called with a context that does not contain a Scaffold.
+- Make your keys go clack-clack-ding.
+- Scan text
+- ImageFilter.shader only supported with Impeller rendering engine.
+- Attempt to access variable that was not assigned a value.
+- Sri Lanka
+- Search Web
+- Invalid encoding before padding
+- Australian Dollar
+- Asking for audio data is not enabled (on the C++ side). Please use `setVisualizationEnabled(true);` to enable.
+- This is not a complete calculation
+- Out of Memory
+- MethodChannel.invokeMethod unexpectedly returned null.
+- Frosted aqua numerals, bright along the top edge. Ringing glass taps and the lightest touch of the set.
+- while setting text input composing rect
+- widgets require an Overlay widget ancestor.
+- An overlay lets widgets float on top of other widget children.
+- loadFile() result
+- Calm as a tea house.
+- Column may not be negative, was
+- The output audio device could not be started or resumed. The audio session may have been taken over by another app, the device may have been unplugged, or the OS denied the request. (on the C++ side).
+- Connection closed while receiving data
+- Ornob Aadi
+- to disk
+- An error (nan or inf value) occurred while getting a filter parameter!
+- length must be in the range [0, 1073741823].
+- englishLike titleSmall 2014
+- Miles per hour
+- Cannot call onDispose after a provider was dispose
+- initialize() failed with error:
+- Invalid argument
+- Cubic inch
+- Unknown error!
+- Select all
+- THE PLOT THICKENS
+- One payment, no subscription. Yours on every phone signed in to your Google account.
+- during method call
+- Peruvian Sol
+- englishLike headlineMedium 2021
+- while checking the availability of Live Text input
+- Microtasks are not supported
+- Invalid Transfer-Encoding header: chunked must be the final transfer coding in requests (RFC 7230 section 3.3.3 rule 3).
+- whiteMountainView headlineLarge
+- Invalid internet address
+- Myanmar Burma
+- North Macedonia Macedonia
+- on channel
+- non-byte value
+- whiteMountainView labelMedium
+- Bahraini Dinar
+- in HTTP header
+- <Default Text Editing Shortcuts>
+- Illegal scheme character
+- The maximum number of active voices has been reached! Try to increase the maximum active voice count with `setMaxActiveVoiceCount`. Also, please read `play/play3d` documentation for more information about the maximum active voice count.
+- Bolivian Boliviano
+- GET EVERYTHING
+- Denmark Greenland Faroe
+- englishLike labelLarge 2021
+- Temporary directory couldn't be created using path_provider.
+- CLOSE THE FILE
+- Tablespoon (US)
+- Server response has no Location header for redirect
+- DLL not found, or wrong DLL!
+- tall labelLarge 2014
+- No calculations yet
+- A guy named Tan took a 90-degree turn. Sources say he went off the charts.
+- ZoneID should not contain % anymore
+- englishLike bodyMedium 2014
+- TextPainter.text must be set to a non-null value before using the TextPainter.
+- Cannot add event after closing
+- A null pointer was captured on the C++ side. This could happen when passing a non initialized pointer (with calloc()) to retrieve FFT or wave data. Or, setVisualization has not been enabled.
+- RESTORE PURCHASES
+- Invalid response line, failed to parse HTTP version
+- Soft bump into a deep thock
+- name shouldn't start with a '.'
+- No tile added. Tap again whenever you want it.
+- Illegal IPv6 address, only one wildcard `::` is allowed
+- Audio format not supported. Please check the audio file format and ensure it is supported by the player.
+- PRESS A KEY
+- Unexpected character
+- readInto failed
+- Cannot add to an unmodifiable list
+- whiteMountainView bodyLarge
+- Unknown text input action:
+- Czech Koruna
+- Invalid request method
+- already exists as a temporary file.
+- Polished steel numerals that catch a horizon. Bright metal pings and a precise double tick on every key.
+- (anonymous function)
+- Temporary directory hasn't been initialized, yet loadAsset() is called.
+- invalid character
+- Unterminated number literal
+- Error determining ANSI support
+- ClientException with
+- dense headlineMedium 2021
+- Operation 'toDartString' not allowed on a 'nullptr'.
+- Illegal length
+- Double release error
+- Data on failed connection
+- No Overlay widget found.
+- NEED BIGGER SCREEN
+- Failed to parse HTTP,
+- must not be greater than the number of characters in the file,
+- THAT'S TOO LONG
+- Invalid base64 data
+- attaching to the render tree
+- is from
+- Bosnia Herzegovina
+- tall displayLarge 2014
+- .<anonymous closure>
+- Tangent is not defined at this angle
+- ONE LEAD LEFT
+- Bhutanese Ngultrum
+- No static
+- Assertion failed
+- invalid text selection:
+- while handling a pointer data packet
+- englishLike titleMedium 2021
+- Namibian Dollar
+- Saudi Riyal
+- Square foot
+- Swiss Franc
+- The purchase did not go through. If you were charged, use Restore purchases in the skin store.
+- Lead cracked. Now go big. Really big.
+- Start may not be negative, was
+- Asking to add a filter that has already been added. Only one of each type is allowed (on the C++ side).
+- englishLike bodyLarge 2014
+- An exception was thrown inside a _ChangeNotifier listener:
+- UAE Dirham
+- Grained oak numerals on dark walnut. Hollow woodblock knocks and a firm rap for every press.
+- Bad start position:
+- in hit-test order
+- The file was not found (on the C++ side).
+- StreamSink is closed
+- Cannot remove from an unmodifiable list
+- TOO FAR OUT
+- New Zealand Dollar
+- tall displayMedium 2021
+- Armenian Dram
+- while activating platform stream on channel
+- An error occurred while getting a filter parameter. This could happen when passing a value outside the parameter range and then trying to get it (on the C++ side).
+- Error event raised in event handler : error condition has been reset
+- Concurrent modification during iteration.
+- United Arab Emirates Emirates Dubai Abu Dhabi
+- Cannot add event while adding a stream
+- The BackgroundIsolateBinaryMessenger.instance value is invalid until BackgroundIsolateBinaryMessenger.ensureInitialized is executed.
+- Chunk size overflows the integer
+- Belarusian Ruble
+- Rwandan Franc
+- with matching arguments
+- Content size exceeds specified contentLength.
+- WAY TOO BIG
+- Bosnia Convertible Mark
+- Newsprint is yours. Welcome to the paper.
+- Unit converter
+- dense titleMedium 2021
+- size limit
+- Canadian Dollar
+- englishLike displayLarge 2014
+- Too many elements
+- Inverse cosine
+- dense labelSmall 2021
+- Scientific & Converter
+- blackMountainView displayLarge
+- No element
+- Failed to decode data using encoding 'utf-8'
+- Player not initialized!
+- ' has already been initialized.
+- File not found!
+- OUT OF RANGE
+- blackMountainView headlineLarge
+- class _AssertionError
+- FILE LOADED EVENT error:
+- Not a capture group name:
+- tall displaySmall 2014
+- Connection closed before full body was received
+- The maximum number of filters has been reached (default is 8)!
+- Calculate from your home screen, without opening PopCalc.
+- Long-press your home screen, tap Widgets, then find PopCalc.
+- (at line
+- Failed to decode data using encoding '
+- -1 TO 1 ONLY
+- Lead cracked. The archive has today's paper.
+- Drawn, not built.
+- Cannot extract a file path from a URI with a query component
+- Invalid date format
+- To introduce an Overlay widget, you can either directly include one, or use a widget that contains an Overlay itself, such as a Navigator, WidgetApp, MaterialApp, or CupertinoApp.
+- Expected envelope, got nothing
+- Costa Rica
+- whiteMountainView titleLarge
+- Invalid proxy configuration
+- while updating text input configuration
+- Error handler must accept one Object or one Object and a StackTrace as arguments, and return a value of the returned future's type
+- blackMountainView displayMedium
+- tall bodySmall 2021
+- SKIN STORE
+- Polish Zloty
+- The current set of widget states is
+- operation failed
+- when reporting an error to an image listener
+- Tips will show again as you go.
+- Cannot extract a file path from a URI with a fragment component
+- Some parameters are invalid!
+- [native code]
+- Initialization failed. Probably an unsupported format.
+- while pasting text to EditableText
+- class _Timer
+- Request already sent
+- blackMountainView labelSmall
+- Unexpected end
+- Invalid radix-
+- Hong Kong
+- Non-https connection "
+- Unsupported scheme '
+- Audio format not supported. Please check the audio file format and ensure it is supported by the player. (on the C++ side).
+- Gibibyte (1024 MiB)
+- Unterminated string
+- NativeCallable(InstanceTearOff(InstanceAccessKind.Instance, this.{FlutterSoLoudFfi._voiceEndedCallback}))
+- tall headlineLarge 2014
+- whiteMountainView displaySmall
+- while processing the key message handler
+- was not.
+- Teaspoon (US)
+- during a platform message callback
+- . The app may not function as expected until you remove this plugin from pubspec.yaml
+- Launch Animation
+- but was
+- Pound per sq inch
+- Redirect loop detected
+- NOW THAT'S A STORY
+- RenderBox was not laid out:
+- Invalid value in input:
+- 0:XECCCCCN:lDb AAAAA
+- Temporary directory hasn't been initialized, yet _getTempFile() is called.
+- Invalid value
+- Invalid request, empty URI
+- 'print' is not supported
+- : Not greater than or equal to
+- Invalid arguments for 'overflow' method sent to dev.flutter/channel-buffers (first argument must be a string)
+- Out of memory!
+- : Not in inclusive range
+- blackMountainView titleMedium
+- resolving an image frame
+- An error occurred while reading PCM frames. (on the C++ side).
+- Invalid URL encoding
+- No Activity found to handle intent {
+- Myanmar Kyat
+- Unexpected address type
+- Failed to get type of stdio handle (fd
+- OS Error
+- Home screen widgets (in Settings)
+- Connection attempt cancelled, host:
+- Socket has been closed
+- Cambodian Riel
+- ! #$%&'  *+ -. 0123456789       ABCDEFGHIJKLMNOPQRSTUVWXYZ   ^_`abcdefghijklmnopqrstuvwxyz | ~
+- Write failed
+- Your maths teacher said never. Do it anyway: any number
+- The traversalParent
+- Cannot add new events after calling close
+- Illegal IPv6 address, address is too short
+- ' was already loaded. Prefer loading only once, and reusing the loaded sound when playing.
+- dense titleLarge 2014
+- Couldn't parse package:stack_trace stack trace line '
+- requestedPort is not in the range 0..65535
+- Failed to read PCM frames.
+- An error occurred while seeking audio data. (on the C++ side).
+- Getting current working directory failed
+- autogenerated stack trace for
+- `url_launcher_android` threw an error:
+- channel is
+- ' without an isolate.
+- 'Uri.base' is not supported
+- GOT IT
+- The null object does not have a
+- Temporary directory initialized at
+- " is non-nullable.
+- Consider using "WidgetStateMapper<
+- Euler number
+- Feet per second
+- Constraints are not available because RenderView has not been given a configuration yet.
+- `shared_preferences_android` threw an error:
+- Stream has been disposed.
+- An ImageStream is considered disposed once at least one listener has been added and subsequently all listeners have been removed and no handles are outstanding from the keepAlive method.
+- To resolve this error, maintain at least one listener on the stream, or create an ImageStreamCompleterHandle from the keepAlive method, or create a new stream for the image.
+- Bubbly pops that play a melody as you type
+- Anonymous function
+- TOO HARD TO HANDLE
+- length failed
+- You save
+- Trying to clear ContentLength on HTTP 1.0 headers with 'Connection: Keep-Alive' set
+- function result
+- was not loaded.
+- dense bodySmall 2014
+- Trying to add PCM data but the stream is marked to be ended already, by the user or when the stream reached its maximum capacity, in this case the stream is automatically marked to be ended. (on the C++ side).
+- Voice ended event received. Removing handle
+- Navigator Scope
+- resolving an image codec
+- SEE THE BUNDLE
+- The sound with specified hash is not found (on the Dart side).
+- Data on closed connection
+- Colombian Peso
+- Contains invalid characters.
+- COME AGAIN?
+- Invalid envelope:
+- The fileAlreadyLoaded return from C++ should not be thrown as an error. It has no effect on functionality: the sound is already loaded, and we get the correct sound back, too.
+- Subscription passed to TLS upgrade is paused
+- Instead of your skin (Android 12+)
+- Trying to set 'Transfer-Encoding: Chunked' on HTTP 1.0 headers
+- Inverse tangent
+- Failed to rasterize a picture:
+- while executing callbacks for FrameTiming
+- englishLike labelSmall 2021
+- SOUND & TOUCH
+- while cutting selection to clipboard
+- Square inch
+- Cup (US)
+- dense titleMedium 2014
+- Unsupported operation:
+- Assertion failed:
+- TAP A SWITCH TO HEAR AND FEEL IT
+- File found, but could not be loaded! Could be a permission error or the file is corrupted.
+- while processing a key handler
+- , invalid port '
+- Scientific keys
+- Invalid bytes parameter in SecureSocket.read (bytes:
+- Honduran Lempira
+- Failed to start the playback. The audio engine could not create a valid voice for this sound. (on the C++ side).
+- Expected method call Map, got
+- Illegal IPv6 address, invalid character
+- Israeli Shekel
+- The pull buffer stream is in an invalid state for this operation.
+- LIMITED EDITION
+- Invalid IPvFuture address character
+- Error on
+- Logarithms need a number above zero
+- Cannot modify unmodifiable map
+- Invalid padding character
+- Ringing taps, feather-light touch
+- tall titleLarge 2014
+- blackMountainView labelLarge
+- tall displayMedium 2014
+- NoSuchMethodError: Cannot assign to final variable '
+- Paraguayan Guarani
+- tall displaySmall 2021
+- Cyanotype paper and hollow line-drawn numerals.
+- STRAIGHT UP. NOPE
+- Tried to read the state of an uninitialized provider
+- Contains invalid character code, not 0 <= code <= 0x10FFFF
+- CAN'T LOG THAT
+- is not a valid format
+- Scientific keys and converter
+- CASE CRACKED
+- US Dollar
+- Azerbaijani Manat
+- Brazilian Real
+- HOLD TO PREVIEW
+- SECRET SKIN FOUND
+- while finalizing the widget tree
+- : Only valid value is
+- Cubic metre
+- <asynchronous suspension>
+- tonal spot
+- The buffer stream can be played only once when using `BufferingType.release` buffer type. (on the C++ side).
+- " is not supported by the platform. Refer to https://docs.flutter.dev/release/breaking-changes/network-policy-ios-android.
+- Sums without opening the app
+- Unrecognized message sent to dev.flutter/channel-buffers (method name too long)
+- parts must not have leading zeros
+- while setting text input editing state
+- Turn on Scientific
+- _Editable must be mounted.
+- NO ADS
+- The constraints given to the overlay (
+- Overlay was given infinite constraints and cannot be sized by a suitable child.
+- Header field
+- Switzerland Liechtenstein
+- Glacier blue with deep navy numerals. Cold, clear, precise.
+- TAN WENT VERTICAL
+- tall titleSmall 2014
+- Cyclic error in JSON stringify
+- Close Bottom Sheet
+- Bad state:
+- The given hash doesn't belong to a pull buffer stream. (on the C++ side).
+- Updates once you leave PopCalc
+- BufferStream can be played only once when using `BufferingType.release` buffer type!
+- Select All
+- Control character in string
+- Unexpected pointer down event for trackpad
+- Connection terminated during handshake
+- Hold the top line to paste a number
+- Pastel tokens, low chroma palettes (32).
+- Default Material You theme at 2021 launch.
+- To use CrossAxisAlignment.baseline, you must also specify which baseline to use using the "textBaseline" argument.
+- while updating text input style
+- while handling pending events
+- Everything unlocked
+- The filter was not found (on the C++ side).
+- Tried calling:
+- dense displaySmall 2021
+- Angolan Kwanza
+- dense bodyMedium 2021
+- Encoded surrogate
+- Cannot clone a disposed image.
+- The clone() method of a previously-disposed Image was called. Once an Image object has been disposed, it can no longer be used to create handles, as the underlying data may have been released.
+- Future already completed
+- Invalid IPv6 address with scope ID
+- ImageFilter.shader requires that the first uniform is a vec2 and at least one sampler uniform is present.
+- Asset not found
+- loadAsset() couldn't load
+- Nordic ice, signal orange.
+- Must be positive and <= 2^32
+- ' has been assigned during initialization.
+- setPosition failed
+- Tap one to put it on.
+- Full Pad
+- must have scheme 'file:'.
+- Cannot use "ref" after the widget was disposed.
+- Use the calculator answer
+- Factorial needs a whole number, zero or above
+- Turn on Scientific & Converter in Settings, then type tan 90 =.
+- Golden hour, all day.
+- Missing expected digit
+- Mongolian Tugrik
+- Tap any number above to change it
+- No number on the clipboard to paste
+- The intro when PopCalc opens
+- Illegal path character
+- tall headlineMedium 2014
+- dense labelLarge 2014
+- Trying to read an uninitialized value.
+- whiteMountainView bodySmall
+- NativeCallable(InstanceTearOff(InstanceAccessKind.Instance, this.{FlutterSoLoudFfi._fileLoadedCallback}))
+- Address family not supported by protocol family, sourceAddress.type must be
+- Out of unicode range
+- OFF THE CHART
+- Trinidad Tobago
+- Singapore Dollar
+- Moroccan Dirham
+- Unexpected type for header named
+- Invalid offset parameter in SecureSocket.read (offset:
+- initialize() result
+- There was an attempt to access the "
+- IT'S OUT OF HAND
+- not in range 2..36
+- " not handled.
+- Tebibyte (1024 GiB)
+- active handles
+- dense displayMedium 2021
+- Cannot send errors on sockets
+- Socket Event Handler
+- Argentine Peso
+- ! NEEDS A WHOLE
+- Unexpected function data
+- Not a valid jstring pointer.
+- Hot off the press.
+- Chinese Yuan
+- HTTP connection timed out after
+- Sound Effects
+- Cannot fire new event. Controller is already firing an event
+- blackMountainView titleSmall
+- sent to
+- must be less than the number of lines in the file,
+- doesn't have
+- At least listener of the StateNotifier
+- fl oz
+- Cannot modify an unmodifiable list
+- Exponent must not be negative:
+- ) would result in an illegal infinite size (
+- wasm code
+- tall labelSmall 2014
+- Writing to a closed socket
+- Line may not be negative, was
+- Trying to add PCM data but the buffer is full or not large enough for the needed PCM data. Try increasing the buffer size. Or, stream buffer has been set to be ended. (on the C++ side).
+- Trying to add PCM data but the buffer is full or not large enough for the needed PCM data. Try increasing the buffer size. Or, stream buffer has been set to be ended.
+- whiteMountainView headlineMedium
+- dense headlineSmall 2021
+- A full calculator in one small square
+- premium skins
+- New in PopCalc 1.7.5
+- Feature not implemented!
+- TextPainter.textDirection must be set to a non-null value before using the TextPainter.
+- Asking for audio data is not enabled! Please use `setVisualizationEnabled(true);` to enable!
+- Bangladeshi Taka
+- Omani Rial
+- Time including microseconds is outside valid range
+- englishLike headlineMedium 2014
+- tall labelMedium 2021
+- while building a TextSpan
+- Invalid response line
+- SECRET SCENE
+- is not a valid platformBrightness.
+- ===== asynchronous gap ===========================
+- skipCount + length
+- Given hash doesn't belong to a pull buffer stream.
+- englishLike labelLarge 2014
+- (at character
+- BottomSheet child
+- Malaysian Ringgit
+- Cannot check existence of file
+- while routing a pointer event
+- The library was found at the specified path, but it could not be loaded.
+- This might be due to missing dependencies or incorrect file permissions.
+- Please ensure that the file has the correct permissions.
+- Log base ten
+- constructor and forget the 'new' operator?
+- Computation ended without result
+- The output audio device could not be started or resumed!
+- ^.*?wasm-function\[(?<member>.*)\]@\[wasm code\]$
+- englishLike headlineLarge 2014
+- EVERYTHING BUNDLE
+- Saudi Arabia
+- is not a _RenderTheater
+- is not a valid link-local address but contains %. Scope id should be used as part of link-local address.
+- This Decoration subclass does not expect to be used for clipping.
+- Empty IP address
+- HOLD HERE
+- Stack trace:
+- <(<anonymous closure>|[^>]+)_async_body>
+- Yemeni Rial
+- Not a valid method
+- Trying to get time consumed from wrong buffer type. This is only available for `BufferingType.preserved` buffers.
+- This widget is the root of the tree, so it has no ancestors, let alone a "
+- no more input
+- Connection failed
+- " field of a WidgetStateMapper<
+- Everything in the store, for one payment.
+- Error retrieving socket type
+- for ColorFilter.
+- Hot off the press. Tap to read.
+- No JNI instance is available
+- Wine velvet, rose-gold trim.
+- Terabyte (1000 GB)
+- Gallon (UK)
+- Egyptian Pound
+- Quart (US)
+- HIDDEN SCENE
+- Illegal IPv4 address,
+- Missing address in IPvFuture address, host, cursor
+- ': Failed assertion: line
+- GET BOTH
+- All yours. Thank you.
+- Cannot create file
+- Metal pings, precise ticks
+- FIRST LEAD CRACKED
+- The player is not initialized (on the C++ side).
+- Audio engine state changed:
+- Invalid base64 padding, '=' not at the end
+- This ticker was canceled:
+- Failed assertion:
+- STATE CHANGED EVENT state:
+- Creation failed
+- englishLike bodyLarge 2021
+- Missing hex-digit in IPvFuture address
+- Hold the answer to copy it
+- Square root
+- IO Service
+- dense titleSmall 2014
+- Mauritian Rupee
+- The handle
+- Unknown mode
+- Concurrent modification during iteration:
+- SEE ALL
+- Cannot open file
+- SOURCE CONFIRMED
+- Connection closed before data was received
+- Stream is already closed
+- Icelandic Krona
+- Illegal IPv6 address, an IPv6 part can contain a maximum of 4 hex digits
+- Unknown undo direction:
+- Uzbekistani Som
+- Dominican Peso
+- Invalid arguments for 'resize' method sent to dev.flutter/channel-buffers (first argument must be a string)
+- Windowing APIs are not enabled.
+- Windowing APIs are currently experimental. Do not use windowing APIs in
+- production applications or plugins published to pub.dev.
+- To try experimental windowing APIs:
+- 1. Switch to Flutter's main release channel.
+- 2. Turn on the windowing feature flag.
+- See: https://github.com/flutter/flutter/issues/30701.
+- Fluid ounce (US)
+- Woodblock knocks, firm raps
+- Both drops for
+- : index must not be negative
+- No such method or field:
+- Every key in two rows
+- SoLoud has not been initialized yet. Call `SoLoud.init()` first and await it. Alternately, you can check the synchronous `SoLoud.isInitialized` bool just before calling any SoLoud method.
+- Europe Eurozone Germany France Italy Spain Ireland Netherlands Holland Belgium Austria Portugal Finland Greece Croatia Slovakia Slovenia Estonia Latvia Lithuania Luxembourg Malta Cyprus
+- Invalid arguments for 'overflow' method sent to dev.flutter/channel-buffers (channel name must be less than 254 characters long)
+- while notifying status listeners for
+- while resolving a PointerSignalEvent
+- boolean expression
+- A tip just came in. The case file is under the ??? skin.
+- Super class of class '
+- : Not less than or equal to
+- No ProviderScope found
+- Failed to create Opus decoder.
+- Sage paper, sumi ink numerals and a terracotta seal.
+- Invalid length parameter in SecureSocket.read (length:
+- EXTRA! EXTRA!
+- Georgian Lari
+- Mozambican Metical
+- . This is not expected but not blocking. Worth to file a bug with a simple reproducible code.
+- Ukrainian Hryvnia
+- An unknown error occurred on the C++ side.
+- The feature is not implemented on the C++ side.
+- `path_provider_android` threw an error:
+- englishLike bodySmall 2014
+- unexpected yield
+- The error handler of Future.then must return a value of the returned future's type
+- One payment.
+- Toggle sign
+- Cannot extract a file path from a
+- Show more scientific keys
+- blackMountainView bodySmall
+- "colors" and "colorStops" arguments must have equal length.
+- englishLike displayLarge 2021
+- Widgets that mix AutomaticKeepAliveClientMixin into their State must call super.build() but must ignore the return value of the superclass.
+- Use NativePlatform.current!.toJson instead
+- Content-Length must contain only digits
+- Root Focus Scope
+- Look Up
+- tall labelMedium 2014
+- Unrecognized string escape
+- while notifying listeners for
+- The DLL was not found.
+- Negative input exceeds the limit of integer
+- NICE TRY
+- dense labelSmall 2014
+- Home Screen Widgets
+- blackMountainView titleLarge
+- Invalid type:
+- There are several ways to avoid this problem. The simplest is to use a Builder to get a context that is "under" the Scaffold. For an example of this, please see the documentation for Scaffold.of():
+- Already done? Do it again.
+- South Korea Korea
+- Square mile
+- Can't finalize a finalized Request.
+- More than one value for header
+- play(): soundHash
+- IPv4 address should contain exactly 4 parts
+- All colors are grayscale, no chroma.
+- while setting text input size and transform
+- Jordanian Dinar
+- Try wrapping the Overlay in a SizedBox to give it a finite size or use an OverlayEntry with canSizeOverlay set to true.
+- Scheme not starting with alphabetic character
+- Windows paths with drive letter must be absolute
+- HANDCRAFTED BY
+- Deferred library
+- while popping route
+- dense bodyLarge 2021
+- . Dismiss tip
+- Dominican Republic
+- Invalid UTF-8 byte
+- CASE PC-1337
+- in type cast
+- Window toolkit not recognized:
+- Invalid request, unexpected
+- Unknown error
+- ended while it was being stopped.
+- ancestor was
+- HOW IS IT THIS BIG
+- Attempt to execute code removed by Dart AOT compiler (TFA)
+- must come after start
+- tall labelSmall 2021
+- An error occurred while reading the decoder data format. Probably for an unsupported or broken format. (on the C++ side).
+- Follows your media volume
+- Invalid character
+- Jamaican Dollar
+- englishLike titleMedium 2014
+- Invalid base64 encoding length
+- blackMountainView labelMedium
+- A clock on your time.
+- Someone is waiting.
+- Socket is closed
+- Truncated URI
+- The sound with specified hash is not found (on the C++ side).
+- Clock ticks, struck iron, brass and a tolling bell
+- Algerian Dinar
+- New Zealand Kiwi
+- OKAY, THAT'S A LOT
+- while calling onChanged
+- Invalid empty scheme
+- Radiant marigold with espresso numerals and a vermilion kick.
+- The ticker was canceled before the "orCancel" property was first used.
+- Nigerian Naira
+- Missing padding character
+- Turkey Turkiye
+- Trying to set 'Connection: Keep-Alive' on HTTP 1.0 headers with no ContentLength
+- Failed to parse header value
+- Vietnamese Dong
+- A new face for every numeral and key.
+- tall headlineMedium 2021
+- Invalid HTTP header field name:
+- Zambian Kwacha
+- to clipboard
+- . Change unit
+- Invalid response, status code is over 3 digits
+- The handle is not found! The playing handle could have been stopped or ended and it is no more valid!
+- ). To avoid that, the Overlay tried to size itself to one of its children, but no suitable non-positioned child that belongs to an OverlayEntry with canSizeOverlay set to true could be found.
+- Albanian Lek
+- Payment pending. This unlocks by itself as soon as Google Play confirms it.
+- Reading from a closed socket
+- Lite Effects Mode
+- length must be in the range [0, 268435455].
+- Turkish Lira
+- Sharp click, then the bottom-out
+- Moldovan Leu
+- Expected envelope List, got
+- HOW DO I FIT IT ALL
+- Square centimetre
+- No playback devices were found while initializing engine or when changing the output device.
+- Invalid double
+- tall bodyLarge 2021
+- There was a problem creating or opening the temporary folder that is used to hold audio files.
+- Failed host lookup: '
+- " must contain "
+- CASE CLOSED
+- dense titleLarge 2021
+- "recorder" must not already be associated with another Canvas.
+- Cube root
+- threw an exception
+- when the notifier tried to update its state.
+- The exceptions thrown are:
+- Platform interfaces must not be implemented with `implements`
+- Failed to create decoder. This could happen when some internal error occurred while creating the decoder. Maybe not enough memory or maybe the data is corrupted. (on the C++ side).
+- Mexican Peso
+- Illegal drive letter
+- <optimized out>
+- South Korean Won
+- by an image listener
+- ' as a function. Since types do not define a method 'call', this is not possible. Did you intend to call the
+- dense bodySmall 2021
+- File closed
+- Glowing green tubes on a night wall. Buzzing synth zaps and a short electric tingle on each key.
+- Called updateOverrides on a ProviderContainer that was already disposed
+- Invalid base64 padding, padded length must be multiple of four, is
+- Units and currency, one tap per pair
+- Invalid arguments for 'resize' method sent to dev.flutter/channel-buffers (channel name must not contain any null bytes)
+- CAN'T ! THAT
+- Invalid unicode escape
+- quoted string
+- Angles in degrees. Tap for radians
+- OWN HAPTICS
+- PictureRecorder did not start recording.
+- More functions
+- contains no null elements.
+- fallback style; consider putting your text in a Material
+- Unable to load asset: "
+- while requesting autofill
+- I WASN'T READY
+- NativeCallable(InstanceTearOff(InstanceAccessKind.Instance, this.{FlutterSoLoudFfi._mixerOutputDataCallback}))
+- Kyrgyzstani Som
+- must be not be greater than the number of characters in the file,
+- blackMountainView displaySmall
+- Tunisian Dinar
+- Some numbers are too big to print. Find one.
+- LinkedListEntry is already in a LinkedList
+- Invalid base64 padding, more than two '=' characters
+- scaleOnInfinitePrecision is required for rationale without finite precision
+- Content size below specified contentLength.
+- Open bracket
+- Numbers from before 1.6.1
+- POP CALC
+- Proxy failed to establish tunnel (
+- Could not reach Google Play. Try again in a moment.
+- TweenSequence.evaluate() could not find an interval for
+- Cannot open stdio file for:
+- Focus Scope
+- <no message available>
+- Cannot be a string, number, boolean, record, null, Pointer, Struct or Union
+- Invalid envelope
+- Invalid header field name, with
+- skins and
+- Socket is being closed
+- each part must be in the range 0..255
+- tall displayLarge 2021
+- Illegal percent encoding in URI
+- Look, sound and haptics, made as one set.
+- Tap the answer when done
+- englishLike labelMedium 2014
+- while starting Live Text input
+- read failed
+- Failed to seek audio data.
+- cannot be the child of the traversalChild
+- Unknown key event type:
+- Smooth and quiet, one clean landing
+- ROOTS HATE MINUS
+- Primary functions
+- (That's what she said)
+- Key not in map.
+- whiteMountainView bodyMedium
+- while handling a gesture
+- englishLike labelSmall 2014
+- ZERO SAYS NO
+- Content-Length too large
+- Skins and sounds live here
+- tall titleMedium 2021
+- are not in the same render tree.
+- gal UK
+- Invalid status code
+- Shows the answer as you type
+- tall titleLarge 2021
+- Square metre
+- A message on the
+- Ghanaian Cedi
+- ASK A PHILOSOPHER
+- Decimal point
+- englishLike headlineLarge 2021
+- Macanese Pataca
+- Ten to the power
+- Search country, currency or code
+- Invalid direction
+- Ethiopian Birr
+- bytes written while expected
+- Internal error: unexpected format for ready message: '
+- Added. Swipe down from the top of the screen and tap PopCalc.
+- United Kingdom UK Britain England Scotland Wales Sterling
+- ' in URI
+- Kilometres per hour
+- It is already in your Quick Settings. Swipe down to find it.
+- Cannot close file
+- while setting text input caret rect
+- StreamSink is already bound to a stream
+- ^\s*at (?:(\S.*?)(?: \[as [^\]]+\])? \((.*)\)|(.*))$
+- whiteMountainView displayLarge
+- " must be
+- Could not allocate
+- englishLike titleLarge 2021
+- Scientific calculator
+- To see where the object was released, set `Jni.captureStackTraceOnRelease = true`.
+- Lao Kip
+- englishLike labelMedium 2021
+- getter or setter
+- dense bodyLarge 2014
+- ink renderer
+- Hold the clock.
+- Japanese Yen
+- loadAsset() couldn't write
+- Client is closed
+- while attaching the text input client
+- called ProviderSubscription.read on a subscription that was closed
+- writeFrom failed
+- while de-activating platform stream on channel
+- dense labelLarge 2021
+- Romanian Leu
+- Or everything for
+- was null, but part
+- Tokens and palettes match source color.
+- Primary Container is source color, adjusted to ensure contrast with surfaces.
+- For example, if source color is black, it is lightened so it doesn't match surfaces in dark mode.
+- Tertiary palette is complement of source color.
+- The type parameter is not nullable
+- The sound file has already been loaded!
+- Maldivian Rufiyaa
+- <Shortcut Registrar>
+- Constructor will never be called because null is never provided as current tween.
+- Cannot complete a future with itself
+- Trying to create an exception from PlayerErrors.maxActiveVoiceCountReached. This is a non-blocking error, so it should not be thrown as an exception. This is a bug in the library. Please report it.
+- whiteMountainView labelLarge
+- Bought one by one
+- rates of
+- Slate black with crisp white numerals and amber operators.
+- VOICE ENDED EVENT handle:
+- Bulgarian Lev
+- tall titleSmall 2021
+- Your phone will ask where to put it.
+- Redirect limit exceeded
+- Pint (US)
+- Costa Rican Colon
+- Invalid port
+- NativeCallable is already closed.
+- Host platform returned null value for non-null return value.
+- channel was discarded before it could be handled.
+- The capacity of the
+- Soft, warm marimba tones
+- "matrix4" must have 16 entries.
+- position must be greater than or equal to 0.
+- Cannot remove from a fixed-length list
+- The whole keypad, right on your home screen
+- Arena no longer in use, `releaseAll(reuse: false)` was called.
+- The context line "
+- blackMountainView headlineSmall
+- Error handler must accept one Object or one Object and a StackTrace as arguments.
+- dense displayMedium 2014
+- LOG SAYS NO
+- Hong Kong Dollar
+- englishLike displayMedium 2021
+- Illegal value
+- Future not completed
+- Can't divide by zero
+- Your last answer. Tap it for a keypad
+- Type to replace
+- Norwegian Krone
+- The given AudioSource is not a buffer stream. (on the C++ side).
+- NativeCallable(InstanceTearOff(InstanceAccessKind.Instance, this.{FlutterSoLoudFfi._stateChangedCallback}))
+- Gigabyte (1000 MB)
+- Positive input exceeds the limit of integer
+- Haptic Feedback
+- Rate PopCalc
+- Trying to create an exception from PlayerErrors.noError. This is a bug in the library. Please report it.
+- No error
+- whiteMountainView titleSmall
+- while calling onSelectionChanged for
+- does not match
+- The final hour.
+- LIMITED DROP
+- Sri Lankan Rupee
+- Live Preview on Top
+- No such element
+- tall bodyMedium 2021
+- dense displayLarge 2014
+- ) must be a multiple of BYTES_PER_ELEMENT (
+- handling status bar action
+- Mechanical keys with a carriage bell
+- Cannot extract a non-Windows file path from a file URI with an authority
+- Qatari Riyal
+- A less elegant but more expedient solution is assign a GlobalKey to the Scaffold, then use the key.currentState property to obtain the ScaffoldState rather than using the Scaffold.of() function.
+- Illegal IPv6 address, invalid start colon
+- Trying to create an exception from ReadSamplesErrors.noError. This is a bug in the library. Please report it.
+- ' has no instance
+- Paste a number
+- Copy converted value
+- Trinidad and Tobago Dollar
+- shift-amount must be positive
+- Ugandan Shilling
+- englishLike titleSmall 2021
+- blackMountainView bodyLarge
+- South Africa
+- dense displaySmall 2014
+- Double-check whether the map was used in a place that documents support for WidgetStateProperty objects. If so, please file a bug report. (The https://pub.dev/ page for a package contains a link to "View/report issues".)
+- Failed to decode Opus packet.
+- No proxies given
+- China Renminbi RMB
+- FILM SOUNDS
+- Russian Rouble
+- characters long.
+- Almost identical to Fidelity.
+- Tertiary palette is analogue of source color.
+- Found by dividing color wheel by 6, then finding the 2 colors adjacent to source.
+- The one that increases hue is used.
+- No constructor '
+- while copying selection to clipboard
+- play(): no valid handle was returned
+- Broadcast stream controllers do not support pause callbacks
+- IT WON'T FIT
+- frames from
+- ' was called on null.
+- class _FakeAsync
+- Could not parse BigInt
+- HMM. NO
+- while rebuilding dirty elements
+- Closure call with mismatched arguments: function '
+- Indonesian Rupiah
+- The authentication challenge sent by the server is not correctly formatted.
+- Square yard
+- <Default WidgetsApp Shortcuts>
+- Must not be null
+- Mebibyte (1024 KiB)
+- Invalid content length
+- NO REAL ROOT
+- Invalid method call:
+- dense labelMedium 2014
+- Afghan Afghani
+- while showing the text input client
+- has already been removed by another event like scheduleStop or ended sound.
+- Askind to add another filter, but no more then 8 is allowed (on the C++ side).
+- The Content-Length header occurred more than once, at most one is allowed.
+- No host specified in URI
+- while processing a raw key listener
+- @\S+ line \d+ >.* (Function|eval):\d+:\d+
+- Kenyan Shilling
+- : no indices are valid
+- unknown source
+- Tried to read a provider from a ProviderContainer that was already disposed
+- HTTP headers are not mutable
+- Read failed
+- Too few elements
+- Hold the sun.
+- THAT'S NOT MATH
+- Failed to retrieve decoder data format.
+- The span text "
+- Cream numerals on deep wine. Dressed up for the evening.
+- Light as a fingertip on crystal.
+- Bus id not found!
+- is not true.
+- Missing end `]` to match `[` in host
+- by a synchronously-called image error listener
+- Trying to add PCM data but the stream is marked to be ended already, by the user or when the stream reached its maximum capacity, in this case the stream is automatically marked to be ended.
+- Connection closed before response was received
+- Not available yet. Check that Google Play is reachable and try again later.
+- dense headlineLarge 2021
+- Nicaraguan Cordoba
+- Request aborted by `abortTrigger`
+- An async operation is currently pending
+- No playback devices were found while initializing engine or when changing the output device. (on the C++ side).
+- handleError callback must take either an Object (the error), or both an Object (the error) and a StackTrace.
+- Czech Republic Czechia
+- while detaching the text input client
+- The shader is missing a sampler uniform.
+- Bus id not found! (on the C++ side).
+- HOT ON THE TRAIL
+- Philippines Filipino
+- Invalid arguments for 'resize' method sent to dev.flutter/channel-buffers (second argument must be an integer in the range 0 to 2147483647)
+- Last day
+- Gallon (US)
+- must not be NaN
+- Kuwaiti Dinar
+- not a subtype of "Landroid/content/Context;"
+- tall bodySmall 2014
+- Invalid response, invalid HTTP version
+- e to the power
+- Failed to decode Opus data. This could happen when the data is corrupted. (on the C++ side).
+- Timer interface not supported.
+- Pop-up keypad from your home screen
+- Use Wallpaper Colours
+- Macau Macao
+- A Dart object attempted to access a native peer, but the native peer has been collected (nullptr). This is usually the result of calling methods on a native-backed object when the native resources have already been disposed.
+- Illegal IPv6 address, an address must contain at most 8 parts
+- A tube sign after dark.
+- (elided one frame from
+- Unexpected extension byte
+- "points" must have an even number of values.
+- : index should be less than
+- Nothing matches "
+- Failed to load dynamic library at path:
+- Swipe down twice from the top, tap the pencil (edit), then drag the PopCalc tile into your panel.
+- Cannot change an unmodifiable set
+- class _RawReceivePortImpl
+- NOT AVAILABLE
+- Unexpected handle type
+- Unrecognized method '
+- Show Tips Again
+- position must be less than or equal to the string length.
+- Oak on walnut, dry and solid.
+- Your last three answers, tap to go on
+- CLEAR ALL
+- Unknown text cursor action:
+- The buffer type is not suitable for asking for time consumed. Please use a buffer of type `BufferingType.released`. (on the C++ side).
+- Out of memory on the C++ side.
+- The sound with specified hash is not found!
+- englishLike displaySmall 2021
+- Your purchases are restored.
+- Not a byte value at index
+- Cubic foot
+- comes after offset
+- Invalid hex digit
+- ' has not been initialized.
+- is expected to be a Hex digit
+- Russia Ruble
+- Invalid image dimensions.
+- Answer Shelf
+- in a line within "
+- LIVE SKY
+- dense labelMedium 2021
+- Message corrupted
+- Cream keycaps on a dark board, with clicky, tactile and linear switches you can swap in settings.
+- ON THE CASE
+- Back to calculator
+- IPv4 addresses cannot have a scope ID
+- image failed to precache
+- No events after a done.
+- The error handler of Future.catchError must return a value of the future's type
+- <SnackBar Hero tag -
+- (\S+)@(\S+) line (\d+) >.* (Function|eval):\d+:\d+
+- AbiSpecificInteger is missing mapping for "
+- during a platform message response callback
+- Invalid response status code with
+- Update currency rates.
+- blackMountainView bodyMedium
+- dense headlineMedium 2014
+- Invalid method call
+- tall headlineSmall 2021
+- Missing extension byte
+- Simple calculator
+- while hiding the text input client
+- An invalid parameter was passed to SoLoud (on the C++ side).
+- Try 9 ^ 9999 =. The paper won't have room.
+- The sound handle is not found (on the C++ side).
+- Swedish Krona
+- Failed to start the playback. The audio engine could not create a valid voice for this sound.
+- tall bodyLarge 2014
+- PopFace: our own new numbers
+- contains no elements matching
+- Sound and haptics come with
+- class _FrameCallbackEntry
+- Close bracket
+- Brunei Dollar
+- tall labelLarge 2021
+- englishLike bodySmall 2021
+- Stack Overflow
+- Angles in radians. Tap for degrees
+- Socket closed before request was sent
+- `const Object()` cannot be used as the token.
+- Thai Baht
+- The specific widget that could not find a
+- blackMountainView headlineMedium
+- whiteMountainView labelSmall
+- Isolate.spawn ready
+- Swap units
+- TODAY'S EDITION
+- Tap the clock (History) and open Today's Edition.
+- englishLike titleLarge 2014
+- Nepalese Rupee
+- whiteMountainView headlineSmall
+- File found, but could not be loaded! Could be a permission error, or the file is corrupted, or the format is not supported. (on the C++ side).
+- Hungarian Forint
+- Unknown keymap for key events:
+- Invalid arguments for 'overflow' method sent to dev.flutter/channel-buffers (arguments must be a two-element list, channel name and flag state)
+- while resolving an image
+- The pull buffer stream is in an invalid state for this operation. (on the C++ side).
+- bytes written but expected
+- HTTP request failed. Client is already closed.
+- Megabyte (1000 KB)
+- None of the provided map keys matched this set, and the type "
+- Cannot delete file
+- Failed to convert string to a JString:
+- Metres per second
+- Deleted enum value from
+- Offset may not be negative, was
+- Synth zaps, electric tingle
+- Zero divided by zero is undefined
+- Unknown value for ReadSamplesErrors:
+- CalculatorState(expr: "
+- Xiph libraries not found. Please check the installation and ensure the required libraries are available. Ref:https://docs.page/alnitak/flutter_soloud_docs/get_started/no_xiph_libs
+- englishLike headlineSmall 2014
+- initialize() called
+- stop() takes too much time for handle
+- Pointer address must be aligned to a multiple of the element size (4).
+- APP ICON
+- while applying input formatters
+- by a synchronously-called image listener
+- Invalid file mode for this operation
+- Inverse sine
+- Invalid arguments for 'resize' method sent to dev.flutter/channel-buffers (arguments must be a two-element list, channel name and new capacity)
+- Thumper drums, falling sand, a wailing choir
+- One tap from the pull-down panel
+- (at offset
+- SoLoud.deinit() was called during initialization.
+- The reference was null
+- length must be in the range [0, 536870911].
+- British thermal unit
+- Unexpected token:
+- Exception in Java:
+- while sending accessibility event
+- in URI
+- ^\s*at (?:(?<member>.+) )?(?:\(?(?:(?<uri>\S+):wasm-function\[(?<index>\d+)\]\:0x(?<offset>[0-9a-fA-F]+))\)?)$
+- THE EDITOR'S CASE FILE
+- Indian Rupee
+- ^eval at (?:\S.*?) \((.*)\)(?:, .*?:\d+:\d+)?$
+- ?>()", or adding the "WidgetState.any" key to this map.
+- No purchases found for this Google account.
+- TYPO, PROBABLY
+- Millimetre of mercury
+- declared in class '
+- Uruguayan Peso
+- Living dunes.
+- THAT'S HUGE
+- Lebanese Pound
+- Header value
+- Pointer address must be aligned to a multiple of the element size (2).
+- The buffer stream with released buffer type cannot be seeked. (on the C++ side).
+- Nautical mile
+- Invalid HTTP header field value:
+- INFINITY? NOPE
+- Pattern matching error
+- dense bodyMedium 2014
+- Iraqi Dinar
+- while setting the system UI overlay style
+- No implementation found for method
+- asynchronous suspension
+- not found
+- Unexpected end of input
+- was invoked but isn't implemented by
+- tall bodyMedium 2014
+- Invalid number
+- British Pound
+- Another exception was thrown:
+- Illegal character in path:
+- whiteMountainView titleMedium
+- United States America USA Ecuador El Salvador Panama
+- TimeoutException after
+- Ink on paper in halftone dots, with a red stamp.
+- THAT'S IMAGINARY
+- Show fewer scientific keys
+- while restoring focus in the navigator
+- init() called
+- is not a _RenderDeferredLayoutBox
+- Receiver: top-level
+- WITH THE BUNDLE
+- tall titleMedium 2014
+- Illegal IPv6 address, missing part
+- Calmer motion, saves battery
+- englishLike displayMedium 2014
+- The shader has fewer than two float uniforms.
+- The result is too large
+- dense titleSmall 2021
+- ' sent to
+- : Valid value range is empty
+- Guatemalan Quetzal
+- ^<asynchronous suspension>\n?$
+- yield before stream is listened to
+- "colors" must have length 2 if "colorStops" is omitted.
+- Libyan Dinar
+- Exists failed
+- tall headlineLarge 2021
+- Invalid length, must be multiple of four
+- Macedonian Denar
+- Unable to get application documents directory
+- Index out of range
+- Unfinished UTF-8 octet sequence
+- Cannot add to a fixed-length list
+- Filter not found!
+- englishLike displaySmall 2014
+- The player has already been inited!
+- Serbian Dinar
+- I CAN'T TAKE IT ALL
+- NO TRACKING
+- tall headlineSmall 2014
+- NOT BY ZERO
+- sound pack
+- Unable to establish connection on channel: "
+- dense headlineSmall 2014
+- englishLike bodyMedium 2021
+- " is not a supported type.
+- Windows paths with \\?\ prefix must be absolute
+- whiteMountainView displayMedium
+- " must start at column
+- Missing '.' in IPvFuture address
+- South African Rand
+- No content even though contentLength was specified to be greater than 0:
+- Time out of range
+- No top-level
+- Inverse sine and cosine need a value from -1 to 1
+- englishLike headlineSmall 2021
+- Past answers live here
+- NEW IN 1.7.5
+- Iranian Rial
+- Invalid number of arguments in evaluate response
+- BufferStream with released buffer type cannot be seeked.
+- The app requested a view, but the platform did not provide one.
+- This is likely because the app called `runApp` to render its root widget, which expects the platform to provide a default view to render into (the "implicit" view).
+- However, the platform likely has multi-view mode enabled, which does not create this default "implicit" view.
+- Try using `runWidget` instead of `runApp` to start your app.
+- `runWidget` allows you to provide a `View` widget, without requiring a default view.
+- Unable to spawn isolate:
+- Reason phrase
+- REAL CLOCK
+- dense displayLarge 2021
+- Cannot check existence
+- StreamSink is bound to a stream
+- Illegal character in path
+- zero can not be used as denominator
+- Natural log
+- Today's edition is already in the archive.
+- Illegal IPv6 address, an address without a wildcard must contain exactly 8 parts
+- Unexpected state:
+- TextPainter.paint called when text geometry was not yet calculated.
+- Please call layout() before paint() to position the text before painting it.
+- Rates of
+- Danish Krone
+- to jvalue
+- Quick Settings Tile
+- Given hash doesn't belong to a buffer stream.
+- Something sleeps below.
+- Legacy Font
+- during a scheduler callback
+- days left
+- Use after release error
+- Pakistani Rupee
+- Cannot instantiate abstract class
+- Loader has already been initialized. Not initializing again.
+- Converting object to an encodable object failed:
+- Chilean Peso
+- No real root of a negative number
+- <anonymous closure>
+- IT'S SO MUCH BIGGER
+- THAT'S WAY TOO MUCH
+- Converting object did not return an encodable object:
+- Unable to get temporary directory
+- dense headlineLarge 2014
+- Cannot add new events while doing an addStream
+- Invalid MIME type
+- Overlong encoding
+- media type
+- while checking if the clipboard has strings
+- Codec failed to produce an image, possibly due to invalid image data.
+- Stream has already been listened to.
+- Botswana Pula
+- The player has already been initialized (on the C++ side).
+- Square kilometre
+- Cold, hard, mirror-bright.
+- WidgetStateProperty objects should only be used in places that document their support.
+- The asset does not exist or has empty data.
+- Split something into nothing.
+- New Taiwan Dollar
+- Attempt to access isolate static field '
+- Connection closed before full header was received
+- name shouldn't end with a '.'
+- LOGS NEED MORE
+- Kazakhstani Tenge
+- Attempted to use type '
+- done() must not be called more than once on the same
+- Capture null pointer error. Could happens when passing a non initialized pointer (with calloc()) to retrieve FFT or wave data. Or, setVisualization has not been enabled.
+- CAN'T SPLIT NOTHING
+- cannot convert
+- TAP TO HEAR AND FEEL IT
+- Out of memory
+- No debuggable code where breakpoint was requested
+- Background Compilation Failed
+- Branch offset overflow
+- SnapshotWriter Error
+- No api calls are allowed while unwind is in progress
+- isolate is exiting
+- Callbacks into the Dart VM are currently prohibited. Either there are outstanding pointers from Dart_TypedDataAcquireData that have not been released with Dart_TypedDataReleaseData, or a finalizer is running.
