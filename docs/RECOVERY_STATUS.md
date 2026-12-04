@@ -177,3 +177,23 @@ Upstream references checked for this audit:
 - https://github.com/radareorg/r2flutter/blob/main/README.md
 
 This audit does not claim a parser execution or source recovery. The original XAPK / libapp.so is not currently present in the working container or located in the Library, so binary-level validation remains blocked until that input is available again.
+
+
+## XAPK reattached and prototype implementation started (2026-12-04)
+
+The user reattached the original XAPK at `/mnt/data/com.ornobaadi.popcalc_1.7.5.xapk`. It was successfully opened and inspected. The package contains six ZIP entries: the base APK, ARM32 ABI split, English language split, MDPI density split, icon and manifest.
+
+Verified package facts from the XAPK manifest:
+- Package `com.ornobaadi.popcalc`, version 1.7.5 / version code 24.
+- Minimum SDK 32, target SDK 36.
+- Base APK 12,225,462 bytes; ARM32 split 19,100,644 bytes.
+- ARM32 split contains `lib/armeabi-v7a/libapp.so` (7,635,528 bytes) and `libflutter.so` (8,615,900 bytes).
+- Flutter asset bundle contains 5 app font families (Bebas Neue, PopFace Black, PopFace Narrow, Antonio Variable, Inter Variable), app icon artwork, noise texture, 2 shader sources and 320 sound files across 12 named sound packs plus 3 root-level sounds.
+
+The original XAPK is now available in the current working session and its Flutter assets / native libraries were extracted into a temporary research workspace for inspection. The public repository does not contain the original APK, compiled libraries, publisher signature artwork or unreviewed audio/font redistribution assets.
+
+### Shared implementation baseline
+
+A first interactive web/PWA implementation has been committed at the repository root. It includes standard arithmetic, a scientific-key panel, DEG/RAD mode, history, common unit conversions, light/dark/system appearance, precision settings, sound/haptic toggles, an app manifest and an offline service worker. A GitHub Pages deployment workflow has also been added.
+
+This is a working prototype baseline, not feature parity yet. The parser has not been exhaustively tested against PopCalc semantics, the original UI has not been pixel-matched, the full currency/unit catalog and theme/sound libraries are incomplete, and no native Android APK has been built. The chosen next direction is a single shared web-first implementation packaged for Android after behavior and layout are stabilized, so browser feedback maps directly to the installed app.
