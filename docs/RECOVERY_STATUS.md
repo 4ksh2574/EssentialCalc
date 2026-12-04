@@ -147,3 +147,33 @@ The r2flutter support documentation describes ARM64 as its main analysis target 
 This is a source-code inspection result, **not a successful parser run**. The remaining work is to execute the metadata path against the ARM32 ELF, confirm object/reference counts and fill boundaries, and isolate any architecture-dependent instruction processing. Do not treat class/function output as verified until those structural checks pass.
 
 Repository setup note: this report and the recovered string inventory are preserved in this repository. The original XAPK and binary asset archive are intentionally not committed in this initial documentation-only baseline; they should be added as separately reviewed research inputs when available.
+
+
+## Parser compatibility audit — upstream documentation/source conflict (2026-12-04)
+
+A fresh check of the current upstream r2flutter main branch found an important qualification to the earlier CWS=8 lead:
+
+- src/lib/dart_pool_modern.c: modern_supported() accepts ObjectHeader layouts when compressed_word_size is either 4 or 8.
+- The same source explicitly routes CWS=8 string and read-only metadata classes through the data image; the relevant helper is modern_walk_is_rodata().
+- However, upstream doc/support.md still states that the modern cluster naming scanner is enabled only for ObjectHeader + CWS=4. Its architecture section also identifies ARM64/AArch64 as the actual instruction-analysis target.
+
+**Correct conclusion:** the source contains CWS=8 support logic, but the upstream support documentation does not claim that the complete modern cluster naming path is supported for CWS=8. Therefore we must treat PopCalc's CWS=8 path as **unverified**, not as established compatibility. The next test must determine whether the CWS=8 branch is reachable end-to-end and whether every allocation/fill stream validates. ARM32 instruction analysis remains a separate unsupported/unknown dimension.
+
+### Reproducible test sequence once libapp.so is available
+
+Build the upstream CLI in an environment with radare2 6.2.2+ and its development headers, then run one action per invocation:
+
+1. bin/r2flutter -H libapp.so — verify detected hash, Dart layout, pointer width, and snapshot container.
+2. bin/r2flutter -HH libapp.so — inspect VM/isolate cluster allocation and fill boundaries.
+3. bin/r2flutter -HHH libapp.so — inspect the additional supported payload diagnostics.
+4. bin/r2flutter -c libapp.so — attempt class metadata extraction only after the structural walk passes.
+5. bin/r2flutter -z libapp.so — compare recovered ObjectPool-referenced strings with the existing string inventory.
+
+Record stdout/stderr and compare the parser's reported base-object, object, cluster, reference, and stream-boundary values with the known PopCalc snapshot header. Stop on any count mismatch, unconsumed/truncated stream, invalid reference, or failed cluster fill. Do not run the full -AAA analysis as part of the first metadata-only test; instruction mapping is architecture-sensitive and must be evaluated separately.
+
+Upstream references checked for this audit:
+- https://github.com/radareorg/r2flutter/blob/main/doc/support.md
+- https://github.com/radareorg/r2flutter/blob/main/src/lib/dart_pool_modern.c
+- https://github.com/radareorg/r2flutter/blob/main/README.md
+
+This audit does not claim a parser execution or source recovery. The original XAPK / libapp.so is not currently present in the working container or located in the Library, so binary-level validation remains blocked until that input is available again.
