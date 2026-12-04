@@ -32,3 +32,18 @@
 - No validated class/function graph extracted.
 - No validated ARM32 instruction analysis.
 - No Essential Calculator Flutter project or APK built.
+
+
+## 2026-12-04 — XAPK reattached and shared web prototype
+
+- Reopened the reattached 31.47 MB XAPK successfully.
+- Extracted and inspected base APK Flutter assets and ARM32 native split in a temporary workspace.
+- Confirmed 5 app font families, 8 custom app icon assets, 2 shader sources, 320 sound files across 12 packs plus 3 root-level sounds.
+- Added the first interactive Essential Calculator web/PWA implementation to `index.html`.
+- Added PWA manifest, SVG app icon, offline service worker, feature map and static GitHub Pages workflow.
+- Added settings, standard/scientific calculator keys, DEG/RAD, local history and common unit conversions.
+- JavaScript syntax, service-worker syntax and manifest JSON checks passed. Checked all document IDs for duplicates and all JavaScript ID selectors for missing elements; none found.
+- Ran 9 focused parser checks (arithmetic precedence, grouping, trig in degrees/radians, square root, logarithm, factorial, exponent associativity and percent); all passed.
+- First GitHub Pages workflow reached Configure Pages but could not create the Pages site because the GitHub integration lacks repository Pages administration permission. One-time manual setup is required: repository Settings → Pages → Build and deployment → Source → GitHub Actions. Then the workflow can deploy normally.
+
+This milestone is a functional web/PWA prototype, not native APK delivery or complete PopCalc parity. The next phase is visual comparison against screenshots from the original app, feature-by-feature engine validation, and Android packaging of the same shared codebase.
